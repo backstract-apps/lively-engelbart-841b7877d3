@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lively-engelbart-841b7877d3-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: lively-engelbart-841b7877d3
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
